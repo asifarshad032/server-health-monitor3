@@ -1,0 +1,164 @@
+==============================
+Server Health Check - Wed Dec 17 05:07:10 PST 2025
+==============================
+CPU Load:
+ 05:07:10 up 37 min,  1 user,  load average: 0.21, 0.09, 0.07
+
+Memory Usage:
+              total        used        free      shared  buff/cache   available
+Mem:           3.8G        1.1G        2.1G         13M        583M        2.5G
+Swap:          947M          0B        947M
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+udev            1.9G     0  1.9G   0% /dev
+tmpfs           391M  2.0M  389M   1% /run
+/dev/sda1        20G  6.1G   13G  33% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           2.0G     0  2.0G   0% /sys/fs/cgroup
+/dev/loop1      219M  219M     0 100% /snap/gnome-3-34-1804/72
+/dev/loop0       62M   62M     0 100% /snap/core20/1081
+/dev/loop2      640K  640K     0 100% /snap/gnome-logs/106
+/dev/loop3      2.5M  2.5M     0 100% /snap/gnome-system-monitor/163
+/dev/loop4      768K  768K     0 100% /snap/gnome-characters/726
+/dev/loop5      2.5M  2.5M     0 100% /snap/gnome-calculator/884
+/dev/loop6       66M   66M     0 100% /snap/gtk-common-themes/1515
+/dev/loop7       56M   56M     0 100% /snap/core18/2128
+/dev/loop9      242M  242M     0 100% /snap/gnome-3-38-2004/70
+/dev/loop8       33M   33M     0 100% /snap/snapd/12883
+tmpfs           391M   16K  391M   1% /run/user/121
+tmpfs           391M   24K  391M   1% /run/user/1000
+
+Top 5 Processes:
+USER        PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+asifmal+   1467  1.2  4.5 3308736 180844 tty2   Sl+  04:30   0:26 /usr/bin/gnome-shell
+gdm         844  0.2  3.5 3197816 139928 tty1   Sl+  04:30   0:05 /usr/bin/gnome-shell
+asifmal+   1785  0.1  3.0 1196180 121808 tty2   SLl+ 04:31   0:02 /usr/bin/gnome-software --gapplication-service
+asifmal+   1336  0.8  2.1 478500 85820 tty2     Rl+  04:30   0:18 /usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user/1000/gdm/Xauthority -background none -noreset -keeptty -verbose 3
+asifmal+   1704  0.0  1.6 885312 67340 ?        Ssl  04:30   0:00 /usr/lib/evolution/evolution-calendar-factory
+
+Health check completed successfully
+==============================
+Server Health Check - Wed Dec 17 05:07:14 PST 2025
+==============================
+CPU Load:
+ 05:07:14 up 37 min,  1 user,  load average: 0.21, 0.09, 0.07
+
+Memory Usage:
+              total        used        free      shared  buff/cache   available
+Mem:           3.8G        1.1G        2.1G         13M        583M        2.5G
+Swap:          947M          0B        947M
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+udev            1.9G     0  1.9G   0% /dev
+tmpfs           391M  2.0M  389M   1% /run
+/dev/sda1        20G  6.1G   13G  33% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           2.0G     0  2.0G   0% /sys/fs/cgroup
+/dev/loop1      219M  219M     0 100% /snap/gnome-3-34-1804/72
+/dev/loop0       62M   62M     0 100% /snap/core20/1081
+/dev/loop2      640K  640K     0 100% /snap/gnome-logs/106
+/dev/loop3      2.5M  2.5M     0 100% /snap/gnome-system-monitor/163
+/dev/loop4      768K  768K     0 100% /snap/gnome-characters/726
+/dev/loop5      2.5M  2.5M     0 100% /snap/gnome-calculator/884
+/dev/loop6       66M   66M     0 100% /snap/gtk-common-themes/1515
+/dev/loop7       56M   56M     0 100% /snap/core18/2128
+/dev/loop9      242M  242M     0 100% /snap/gnome-3-38-2004/70
+/dev/loop8       33M   33M     0 100% /snap/snapd/12883
+tmpfs           391M   16K  391M   1% /run/user/121
+tmpfs           391M   24K  391M   1% /run/user/1000
+
+Top 5 Processes:
+USER        PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+asifmal+   1467  1.2  4.5 3308736 180844 tty2   Sl+  04:30   0:26 /usr/bin/gnome-shell
+gdm         844  0.2  3.5 3197816 139928 tty1   Sl+  04:30   0:05 /usr/bin/gnome-shell
+asifmal+   1785  0.1  3.0 1196180 121808 tty2   SLl+ 04:31   0:02 /usr/bin/gnome-software --gapplication-service
+asifmal+   1336  0.8  2.1 478500 85820 tty2     Rl+  04:30   0:18 /usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user/1000/gdm/Xauthority -background none -noreset -keeptty -verbose 3
+asifmal+   1704  0.0  1.6 885312 67340 ?        Ssl  04:30   0:00 /usr/lib/evolution/evolution-calendar-factory
+
+Health check completed successfully
+==============================
+Server Health Check - Wed Dec 17 05:07:45 PST 2025
+==============================
+CPU Load:
+ 05:07:45 up 37 min,  1 user,  load average: 0.12, 0.08, 0.07
+
+Memory Usage:
+              total        used        free      shared  buff/cache   available
+Mem:           3.8G        1.1G        2.1G         13M        583M        2.5G
+Swap:          947M          0B        947M
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+udev            1.9G     0  1.9G   0% /dev
+tmpfs           391M  2.0M  389M   1% /run
+/dev/sda1        20G  6.1G   13G  33% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           2.0G     0  2.0G   0% /sys/fs/cgroup
+/dev/loop1      219M  219M     0 100% /snap/gnome-3-34-1804/72
+/dev/loop0       62M   62M     0 100% /snap/core20/1081
+/dev/loop2      640K  640K     0 100% /snap/gnome-logs/106
+/dev/loop3      2.5M  2.5M     0 100% /snap/gnome-system-monitor/163
+/dev/loop4      768K  768K     0 100% /snap/gnome-characters/726
+/dev/loop5      2.5M  2.5M     0 100% /snap/gnome-calculator/884
+/dev/loop6       66M   66M     0 100% /snap/gtk-common-themes/1515
+/dev/loop7       56M   56M     0 100% /snap/core18/2128
+/dev/loop9      242M  242M     0 100% /snap/gnome-3-38-2004/70
+/dev/loop8       33M   33M     0 100% /snap/snapd/12883
+tmpfs           391M   16K  391M   1% /run/user/121
+tmpfs           391M   24K  391M   1% /run/user/1000
+
+Top 5 Processes:
+USER        PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+asifmal+   1467  1.2  4.5 3308736 180332 tty2   Sl+  04:30   0:27 /usr/bin/gnome-shell
+gdm         844  0.2  3.5 3197816 139928 tty1   Sl+  04:30   0:05 /usr/bin/gnome-shell
+asifmal+   1785  0.1  3.0 1196180 121808 tty2   SLl+ 04:31   0:02 /usr/bin/gnome-software --gapplication-service
+asifmal+   1336  0.8  2.1 478500 85820 tty2     Rl+  04:30   0:19 /usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user/1000/gdm/Xauthority -background none -noreset -keeptty -verbose 3
+asifmal+   1704  0.0  1.6 885312 67340 ?        Ssl  04:30   0:00 /usr/lib/evolution/evolution-calendar-factory
+
+Health check completed successfully
+==============================
+Server Health Check - Wed Dec 17 05:08:15 PST 2025
+==============================
+CPU Load:
+ 05:08:15 up 38 min,  1 user,  load average: 0.07, 0.07, 0.06
+
+Memory Usage:
+              total        used        free      shared  buff/cache   available
+Mem:           3.8G        1.1G        2.1G         13M        583M        2.5G
+Swap:          947M          0B        947M
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+udev            1.9G     0  1.9G   0% /dev
+tmpfs           391M  2.0M  389M   1% /run
+/dev/sda1        20G  6.1G   13G  33% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           2.0G     0  2.0G   0% /sys/fs/cgroup
+/dev/loop1      219M  219M     0 100% /snap/gnome-3-34-1804/72
+/dev/loop0       62M   62M     0 100% /snap/core20/1081
+/dev/loop2      640K  640K     0 100% /snap/gnome-logs/106
+/dev/loop3      2.5M  2.5M     0 100% /snap/gnome-system-monitor/163
+/dev/loop4      768K  768K     0 100% /snap/gnome-characters/726
+/dev/loop5      2.5M  2.5M     0 100% /snap/gnome-calculator/884
+/dev/loop6       66M   66M     0 100% /snap/gtk-common-themes/1515
+/dev/loop7       56M   56M     0 100% /snap/core18/2128
+/dev/loop9      242M  242M     0 100% /snap/gnome-3-38-2004/70
+/dev/loop8       33M   33M     0 100% /snap/snapd/12883
+tmpfs           391M   16K  391M   1% /run/user/121
+tmpfs           391M   24K  391M   1% /run/user/1000
+
+Top 5 Processes:
+USER        PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+asifmal+   1467  1.2  4.5 3308736 180248 tty2   Sl+  04:30   0:27 /usr/bin/gnome-shell
+gdm         844  0.2  3.5 3197816 139928 tty1   Sl+  04:30   0:05 /usr/bin/gnome-shell
+asifmal+   1785  0.1  3.0 1196180 121808 tty2   SLl+ 04:31   0:02 /usr/bin/gnome-software --gapplication-service
+asifmal+   1336  0.8  2.1 478500 85820 tty2     Rl+  04:30   0:19 /usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user/1000/gdm/Xauthority -background none -noreset -keeptty -verbose 3
+asifmal+   1704  0.0  1.6 885312 67340 ?        Ssl  04:30   0:00 /usr/lib/evolution/evolution-calendar-factory
+
+Health check completed successfully
